@@ -8,32 +8,33 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- FontAwesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <!-- Google Fonts (Latin-Ext Türkçe Karakter Desteği Eklendi) -->
+    <!-- Google Fonts (iOS, Android ve Windows için Türkçe/Latin-Ext tam destekli Nunito & Quicksand) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Quicksand:wght@500;600;700&display=swap&subset=latin-ext" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=Quicksand:wght@500;600;700&display=swap&subset=latin-ext" rel="stylesheet">
     <!-- Canvas Confetti Library -->
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
 
     <style>
         body {
-    font-family: 'Quicksand', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    background-color: #070a12;
-    background-image: 
-        /* Karartma katmanı açıldı (0.80), arka plan wallpaper çok daha belirgin hale geldi */
-        linear-gradient(rgba(7, 10, 18, 0.80), rgba(15, 23, 42, 0.80)),
-        url('sibervatan.jpg');
-    background-repeat: repeat;
-    background-position: center;
-    background-size: 240px auto;
-    background-attachment: fixed;
-    touch-action: manipulation;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
-}
+            font-family: 'Quicksand', 'Nunito', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: #070a12;
+            background-image: 
+                linear-gradient(rgba(7, 10, 18, 0.80), rgba(15, 23, 42, 0.80)),
+                url('sibervatan.jpg');
+            background-repeat: repeat;
+            background-position: center;
+            background-size: 240px auto;
+            background-attachment: fixed;
+            touch-action: manipulation;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
 
         h1, h2, h3, .font-heading {
-            font-family: 'Fredoka', cursive, sans-serif;
+            font-family: 'Nunito', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            font-weight: 800;
+            letter-spacing: -0.01em;
         }
 
         .shake {
@@ -286,7 +287,7 @@
             <div class="flex flex-col lg:flex-row items-center justify-between gap-6">
                 <!-- SOL RESİM ALANI -->
                 <div class="w-full lg:w-1/4 flex items-center justify-center min-h-[140px] p-2 bg-transparent">
-                    <img src="soru1_sol.png" alt="Hesap Güvenliği Sol" 
+                    <img src="images/soru1_sol.png" alt="Hesap Güvenliği Sol" 
                          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" 
                          class="max-h-48 w-auto object-contain drop-shadow-[0_0_15px_rgba(56,189,248,0.4)]">
                     <div class="hidden flex-col items-center justify-center text-slate-500 text-xs font-semibold gap-1">
@@ -333,7 +334,7 @@
 
                 <!-- SAĞ RESİM ALANI -->
                 <div class="w-full lg:w-1/4 flex items-center justify-center min-h-[140px] p-2 bg-transparent">
-                    <img src="soru1_sag.png" alt="Hesap Güvenliği Sağ" 
+                    <img src="images/soru1_sag.png" alt="Hesap Güvenliği Sağ" 
                          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" 
                          class="max-h-48 w-auto object-contain drop-shadow-[0_0_15px_rgba(56,189,248,0.4)]">
                     <div class="hidden flex-col items-center justify-center text-slate-500 text-xs font-semibold gap-1">
@@ -356,7 +357,7 @@
             <div class="flex flex-col lg:flex-row items-center justify-between gap-6">
                 <!-- SOL RESİM ALANI -->
                 <div class="w-full lg:w-1/4 flex items-center justify-center min-h-[140px] p-2 bg-transparent">
-                    <img src="soru2_sol.png" alt="Oltalama Sol" 
+                    <img src="images/soru2_sol.png" alt="Oltalama Sol" 
                          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" 
                          class="max-h-48 w-auto object-contain drop-shadow-[0_0_15px_rgba(129,140,248,0.4)]">
                     <div class="hidden flex-col items-center justify-center text-slate-500 text-xs font-semibold gap-1">
@@ -397,7 +398,7 @@
 
                 <!-- SAĞ RESİM ALANI -->
                 <div class="w-full lg:w-1/4 flex items-center justify-center min-h-[140px] p-2 bg-transparent">
-                    <img src="soru2_sag.png" alt="Oltalama Sağ" 
+                    <img src="images/soru2_sag.png" alt="Oltalama Sağ" 
                          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" 
                          class="max-h-48 w-auto object-contain drop-shadow-[0_0_15px_rgba(129,140,248,0.4)]">
                     <div class="hidden flex-col items-center justify-center text-slate-500 text-xs font-semibold gap-1">
@@ -420,7 +421,7 @@
             <div class="flex flex-col lg:flex-row items-center justify-between gap-6">
                 <!-- SOL RESİM ALANI -->
                 <div class="w-full lg:w-1/4 flex items-center justify-center min-h-[140px] p-2 bg-transparent">
-                    <img src="soru3_sol.png" alt="Kişisel Veriler Sol" 
+                    <img src="images/soru3_sol.png" alt="Kişisel Veriler Sol" 
                          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" 
                          class="max-h-48 w-auto object-contain drop-shadow-[0_0_15px_rgba(251,191,36,0.4)]">
                     <div class="hidden flex-col items-center justify-center text-slate-500 text-xs font-semibold gap-1">
@@ -451,7 +452,7 @@
 
                 <!-- SAĞ RESİM ALANI -->
                 <div class="w-full lg:w-1/4 flex items-center justify-center min-h-[140px] p-2 bg-transparent">
-                    <img src="soru3_sag.png" alt="Kişisel Veriler Sağ" 
+                    <img src="images/soru3_sag.png" alt="Kişisel Veriler Sağ" 
                          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" 
                          class="max-h-48 w-auto object-contain drop-shadow-[0_0_15px_rgba(251,191,36,0.4)]">
                     <div class="hidden flex-col items-center justify-center text-slate-500 text-xs font-semibold gap-1">
@@ -474,7 +475,7 @@
             <div class="flex flex-col lg:flex-row items-center justify-between gap-6">
                 <!-- SOL RESİM ALANI -->
                 <div class="w-full lg:w-1/4 flex items-center justify-center min-h-[140px] p-2 bg-transparent">
-                    <img src="soru4_sol.png" alt="Mobil Güvenlik Sol" 
+                    <img src="images/soru4_sol.png" alt="Mobil Güvenlik Sol" 
                          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" 
                          class="max-h-48 w-auto object-contain drop-shadow-[0_0_15px_rgba(52,211,153,0.4)]">
                     <div class="hidden flex-col items-center justify-center text-slate-500 text-xs font-semibold gap-1">
@@ -522,7 +523,7 @@
 
                 <!-- SAĞ RESİM ALANI -->
                 <div class="w-full lg:w-1/4 flex items-center justify-center min-h-[140px] p-2 bg-transparent">
-                    <img src="soru4_sag.png" alt="Mobil Güvenlik Sağ" 
+                    <img src="images/soru4_sag.png" alt="Mobil Güvenlik Sağ" 
                          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" 
                          class="max-h-48 w-auto object-contain drop-shadow-[0_0_15px_rgba(52,211,153,0.4)]">
                     <div class="hidden flex-col items-center justify-center text-slate-500 text-xs font-semibold gap-1">
@@ -546,7 +547,7 @@
             <div class="flex flex-col lg:flex-row items-center justify-between gap-6">
                 <!-- SOL RESİM ALANI -->
                 <div class="w-full lg:w-1/4 flex items-center justify-center min-h-[140px] p-2 bg-transparent">
-                    <img src="soru5_sol.png" alt="Ağ Wi-Fi Sol" 
+                    <img src="images/soru5_sol.png" alt="Ağ Wi-Fi Sol" 
                          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" 
                          class="max-h-48 w-auto object-contain drop-shadow-[0_0_15px_rgba(56,189,248,0.4)]">
                     <div class="hidden flex-col items-center justify-center text-slate-500 text-xs font-semibold gap-1">
@@ -581,7 +582,7 @@
 
                 <!-- SAĞ RESİM ALANI -->
                 <div class="w-full lg:w-1/4 flex items-center justify-center min-h-[140px] p-2 bg-transparent">
-                    <img src="soru5_sag.png" alt="Ağ Wi-Fi Sağ" 
+                    <img src="images/soru5_sag.png" alt="Ağ Wi-Fi Sağ" 
                          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" 
                          class="max-h-48 w-auto object-contain drop-shadow-[0_0_15px_rgba(56,189,248,0.4)]">
                     <div class="hidden flex-col items-center justify-center text-slate-500 text-xs font-semibold gap-1">
@@ -605,7 +606,7 @@
             <div class="flex flex-col lg:flex-row items-center justify-between gap-6">
                 <!-- SOL RESİM ALANI -->
                 <div class="w-full lg:w-1/4 flex items-center justify-center min-h-[140px] p-2 bg-transparent">
-                    <img src="soru6_sol.png" alt="Virüs Lab Sol" 
+                    <img src="images/soru6_sol.png" alt="Virüs Lab Sol" 
                          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" 
                          class="max-h-48 w-auto object-contain drop-shadow-[0_0_15px_rgba(244,63,94,0.4)]">
                     <div class="hidden flex-col items-center justify-center text-slate-500 text-xs font-semibold gap-1">
@@ -641,7 +642,7 @@
 
                 <!-- SAĞ RESİM ALANI -->
                 <div class="w-full lg:w-1/4 flex items-center justify-center min-h-[140px] p-2 bg-transparent">
-                    <img src="soru6_sag.png" alt="Virüs Lab Sağ" 
+                    <img src="images/soru6_sag.png" alt="Virüs Lab Sağ" 
                          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" 
                          class="max-h-48 w-auto object-contain drop-shadow-[0_0_15px_rgba(244,63,94,0.4)]">
                     <div class="hidden flex-col items-center justify-center text-slate-500 text-xs font-semibold gap-1">
@@ -665,7 +666,7 @@
             <div class="flex flex-col lg:flex-row items-center justify-between gap-6">
                 <!-- SOL RESİM ALANI -->
                 <div class="w-full lg:w-1/4 flex items-center justify-center min-h-[140px] p-2 bg-transparent">
-                    <img src="soru7_sol.png" alt="Siber Acil Durum Sol" 
+                    <img src="images/soru7_sol.png" alt="Siber Acil Durum Sol" 
                          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" 
                          class="max-h-48 w-auto object-contain drop-shadow-[0_0_15px_rgba(192,132,252,0.4)]">
                     <div class="hidden flex-col items-center justify-center text-slate-500 text-xs font-semibold gap-1">
@@ -689,7 +690,7 @@
 
                 <!-- SAĞ RESİM ALANI -->
                 <div class="w-full lg:w-1/4 flex items-center justify-center min-h-[140px] p-2 bg-transparent">
-                    <img src="soru7_sag.png" alt="Siber Acil Durum Sağ" 
+                    <img src="images/soru7_sag.png" alt="Siber Acil Durum Sağ" 
                          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" 
                          class="max-h-48 w-auto object-contain drop-shadow-[0_0_15px_rgba(192,132,252,0.4)]">
                     <div class="hidden flex-col items-center justify-center text-slate-500 text-xs font-semibold gap-1">
@@ -713,7 +714,7 @@
             <div class="flex flex-col lg:flex-row items-center justify-between gap-6">
                 <!-- SOL RESİM ALANI -->
                 <div class="w-full lg:w-1/4 flex items-center justify-center min-h-[140px] p-2 bg-transparent">
-                    <img src="soru8_sol.png" alt="Siber Etik Sol" 
+                    <img src="images/soru8_sol.png" alt="Siber Etik Sol" 
                          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" 
                          class="max-h-48 w-auto object-contain drop-shadow-[0_0_15px_rgba(45,212,191,0.4)]">
                     <div class="hidden flex-col items-center justify-center text-slate-500 text-xs font-semibold gap-1">
@@ -740,7 +741,7 @@
 
                 <!-- SAĞ RESİM ALANI -->
                 <div class="w-full lg:w-1/4 flex items-center justify-center min-h-[140px] p-2 bg-transparent">
-                    <img src="soru8_sag.png" alt="Siber Etik Sağ" 
+                    <img src="images/soru8_sag.png" alt="Siber Etik Sağ" 
                          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" 
                          class="max-h-48 w-auto object-contain drop-shadow-[0_0_15px_rgba(45,212,191,0.4)]">
                     <div class="hidden flex-col items-center justify-center text-slate-500 text-xs font-semibold gap-1">
@@ -893,7 +894,6 @@
         }
 
         function restartGame() {
-            // index.html aynı klasördeyse ana oyun sayfasına döner.
             window.location.href = 'index.html';
         }
 
@@ -905,7 +905,6 @@
         ];
         let currentCardIndex = 0;
 
-        // TEMA İLE UYUMLU ÖZEL POPUP MANTIĞI
         function showErrorModal(message) {
             if (gameOver || gameWon) return;
             document.getElementById('errorModalMessage').innerText = message;
@@ -917,7 +916,6 @@
         }
 
         function closeErrorModal() {
-            // Süre bittiyse Tamam yalnızca uyarıyı kapatır; oyun yeniden başlamaz.
             document.getElementById('errorModal').classList.add('hidden');
         }
 
@@ -936,7 +934,6 @@
             completedCategories.add(catNum);
             document.getElementById('catBadge' + catNum).classList.remove('hidden');
             
-            // Progress Update
             const count = completedCategories.size;
             document.getElementById('completionRateText').innerText = `${count} / 8 Kategori Tamamlandı`;
             document.getElementById('overallProgressBar').style.width = `${(count / 8) * 100}%`;
@@ -992,28 +989,23 @@
             }
         }
 
-        
-     
         // CAT 2 LOGIC
         const msgState = {};
         function classifyMessage(id, choice) {
             const answers = { 1: 'phishing', 2: 'safe', 3: 'phishing' };
             const correctChoice = answers[id];
 
-            // Tıklanan butonu al
             const btnChosen = document.getElementById(`btn${id}_${choice}`);
             const otherChoice = choice === 'phishing' ? 'safe' : 'phishing';
             const btnOther = document.getElementById(`btn${id}_${otherChoice}`);
 
             if (choice === correctChoice) {
-                // DOĞRU SEÇİM: Seçilen buton hover rengini (dolu canlı renk) alır ve kilitlenir
                 if(choice === 'phishing') {
                     btnChosen.className = "flex-1 bg-rose-600 border border-rose-500 text-white py-2 rounded-xl text-xs font-bold transition shadow-lg ring-2 ring-rose-400";
                 } else {
                     btnChosen.className = "flex-1 bg-emerald-600 border border-emerald-500 text-white py-2 rounded-xl text-xs font-bold transition shadow-lg ring-2 ring-emerald-400";
                 }
                 
-                // Her iki butonu da kilitle, kartın etrafını yeşil yap
                 btnChosen.disabled = true;
                 if(btnOther) {
                     btnOther.disabled = true;
@@ -1025,7 +1017,6 @@
                 if (Object.keys(msgState).length === 3) markCategoryComplete(2);
 
             } else {
-                // YANLIŞ SEÇİM: Yanlış seçilen buton soluklaşır ve tıklanmaz olur, diğer seçenek aktif kalır
                 if(choice === 'phishing') {
                     btnChosen.className = "flex-1 bg-rose-950/40 border border-rose-900 text-rose-500 py-2 rounded-xl text-xs font-bold transition opacity-50 cursor-not-allowed";
                 } else {
@@ -1033,7 +1024,6 @@
                 }
                 btnChosen.disabled = true;
 
-                // Puan düşür ve hata modalı göster
                 deductPoints(5, "Yanlış tespit! Bu hamle savunmada açık oluşturdu. Diğer seçeneği deneyebilirsin.");
             }
         }
@@ -1105,7 +1095,6 @@
             }
         }
 
-        // Süre dolduktan sonra arka plandaki oyun butonlarının çalışmasını engelle.
         document.addEventListener('click', function (event) {
             if (!gameOver) return;
             const allowed = event.target.closest('#errorCloseButton, #errorRetryButton');
@@ -1115,7 +1104,6 @@
             }
         }, true);
 
-        // SAYFA AÇILDIĞINDA GERİ SAYIMI BAŞLAT
         startGameTimer();
 
         // CERTIFICATE
